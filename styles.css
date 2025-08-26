@@ -1,0 +1,94 @@
+    * {
+        margin: 0;
+        padding: 0;
+    }
+    
+    body {
+        font-family: "Bungee Tint", sans-serif;
+    }
+
+    header {
+        background-color: rgb(43, 76, 226);
+        color:rgb(0, 0, 0);
+        padding: 10px 40px;
+        border-bottom: solid 4px #070307;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    header h1{
+        font-size: 3em
+    }
+
+    nav ul {
+        list-style-type: none;
+        display: flex;
+        gap: 15px;
+        font-size: .8em;
+    }
+
+    nav a {
+        color:black;
+        text-decoration:
+    }
+
+    .profile-section {
+    padding: 40px 0;
+}
+
+.profile-card, .skill-card {
+    background-color: #333;
+    border: 5px solid #0044ff;
+    padding: 20px;
+    width: 80%;
+    margin: auto;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 8px 8px #000000;
+    /* flex-wrap: wrap; */
+}
+
+.profile-pic {
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+    border: 2px dotted #008cff;
+}
+
+.bio {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 60%;
+}
+
+h2 {
+    color: #010201;
+    text-shadow: 1px 1px 5px #c8ccc8;
+}
+
+.bio p {
+    font-size: .7em;
+    color: #f0eaea;
+}
+
+.skill-card {
+    flex-direction: column;
+}
+
+.skill-card ul {
+    list-style-type: "🎮 ";
+    font-size: .5em;
+    color: white;
+}
+
+footer {
+    font-size: .3em;
+    color: #1c65d1;
+    border-top: 3px solid #080608;
+    margin-top: 40px;
+    padding: 20px;
+    text-align: center;
+}
