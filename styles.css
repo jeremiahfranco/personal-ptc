@@ -37,7 +37,7 @@
 }
 
 .profile-card, .skill-card {
-    background-color: #333;
+    background-color: #2c2b2b;
     border: 5px solid #0044ff;
     padding: 20px;
     width: 80%;
@@ -54,7 +54,7 @@
     border-radius: 50%;
     width: 200px;
     height: 200px;
-    border: 2px dotted #008cff;
+    border: 2px dotted #0044ff;
 }
 
 .bio {
@@ -66,7 +66,7 @@
 
 h2 {
     color: #010201;
-    text-shadow: 1px 1px 5px #c8ccc8;
+    text-shadow: 1px 1px 5px hsl(261, 94%, 44%);
 }
 
 .bio p {
@@ -81,13 +81,13 @@ h2 {
 .skill-card ul {
     list-style-type: "🎮 ";
     font-size: .5em;
-    color: white;
+    color: rgb(255, 255, 255);
 }
 
 footer {
     font-size: .3em;
     color: #1c65d1;
-    border-top: 3px solid #080608;
+    border-top: 3px solid #000000;
     margin-top: 40px;
     padding: 20px;
     text-align: center;
